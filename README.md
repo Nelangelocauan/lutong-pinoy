@@ -1,336 +1,141 @@
-# \# Lutong Pinoy – Filipino Recipe Collection
+Lutong Pinoy - Filipino Recipe Collection
 
-# 
+About the Project
 
-# \## Project Overview
+Lutong Pinoy is a web-based recipe collection that we developed for our final project at the University of Baguio.
 
-# 
+We created this system to help users find Filipino recipes, check the ingredients, and follow cooking instructions. Users can also add their own recipes and save their favorite dishes.
 
-# Lutong Pinoy is a web-based Filipino recipe collection system developed as our final academic project at the University of Baguio.
+Through this project, we applied what we learned about Laravel, CRUD operations, authentication, database management, and web development.
 
-# 
+Features
 
-# Our system provides users with a convenient platform to discover Filipino dishes, explore ingredients, view cooking instructions, manage recipes, and save their favorite dishes. It aims to promote Filipino cuisine through an accessible and user-friendly digital platform.
+- User registration and login
+- Admin and regular user accounts
+- Add, edit, view, and delete recipes
+- Real-time recipe search
+- Category and ingredient filtering
+- Recipe image uploading
+- Favorite recipes
+- Responsive web design
 
-# 
+Technologies Used
 
-# \## System Features
+- Laravel 13
+- PHP 8.4.1 or higher
+- SQLite
+- Blade
+- Tailwind CSS
+- JavaScript
+- AJAX
+- Git and GitHub
 
-# 
+Installation Guide
 
-# \- User registration, login, and logout
+Make sure PHP, Composer, Git, and the required PHP extensions are installed on your computer.
 
-# \- Administrator and regular user accounts
+Step 1. Clone the repository
 
-# \- Filipino recipe collection
+```
+git clone https://github.com/Nelangelocauan/lutong-pinoy.git
+cd lutong-pinoy
+```
 
-# \- Recipe creation, viewing, updating, and deletion
+Step 2. Install dependencies
 
-# \- Real-time recipe search using AJAX
+```
+composer install
+```
 
-# \- Category and ingredient filtering
+Step 3. Set up the environment
 
-# \- Recipe image uploading
+```
+Copy-Item .env.example .env
+php artisan key:generate
+```
 
-# \- Favorite recipe management
+Step 4. Set up the database
 
-# \- Role-based access control
+```
+if (!(Test-Path database/database.sqlite)) {
+    New-Item database/database.sqlite -ItemType File
+}
+php artisan migrate --seed
+```
 
-# \- Responsive dark-themed user interface
+Step 5. Run the application
 
-# \- Database relationships and pivot tables
+```
+php artisan serve
+```
 
-# 
+Open http://127.0.0.1:8000 in your browser.
 
-# \## Technologies Used
+The CSS files are already included in the project. Installing npm dependencies is not required unless you need to rebuild the CSS.
 
-# 
+Demo Accounts
 
-# | Technology | Purpose |
+Admin Account
 
-# |---|---|
+Email: admin@lutongpinoy.test
 
-# | Laravel 13 | Backend framework |
+Password: DemoAdmin2026!
 
-# | PHP 8.4.1+ | Server-side programming |
+Regular User Account
 
-# | SQLite | Database management |
+Email: cook@lutongpinoy.test
 
-# | Blade | Template engine |
+Password: DemoCook2026!
 
-# | Tailwind CSS 4 | User interface styling |
+These accounts are intended for local testing and demonstration only.
 
-# | JavaScript | Client-side functionality |
+Database Relationships
 
-# | AJAX | Real-time search and filtering |
+- User to Recipe: One-to-Many
+- Recipe to User: Many-to-One
+- Recipe to Category: Many-to-Many
+- Recipe to Ingredient: Many-to-Many
+- User to Favorite Recipes: Many-to-Many
 
-# | Composer | PHP dependency management |
+The system uses category_recipe, ingredient_recipe, and favorites as pivot tables.
 
-# | Git and GitHub | Version control |
+The ingredient_recipe table also stores the amount and position of each ingredient.
 
-# 
+Entity Relationship Diagram
 
-# \## Installation Guide
+The ERD can be found in docs/erd.png.
 
-# 
+System Screenshots
 
-# \### System Requirements
+The system screenshots are available in the docs/screenshots folder.
 
-# 
+System Testing
 
-# \- PHP 8.4.1 or higher
+To run the automated tests, enter the following command:
 
-# \- Composer
+```
+php artisan test
+```
 
-# \- SQLite PHP extensions
+The test log is available in docs/test-log.csv.
 
-# \- Git
+Project Documentation
 
-# \- Visual Studio Code (recommended)
+- docs/erd.png
+- docs/technical-document.md
+- docs/test-log.csv
+- docs/screenshots
+- docs/RECIPE-SOURCES.md
+- docs/IMAGE-CREDITS.md
 
-# 
+References
 
-# \### Step 1: Clone the repository
+We used the provided Laravel starter project and online recipe references as guides during development. Recipe images include AI-generated illustrations for demonstration purposes. Source references and image credits are included in the documentation folder.
 
-# 
+Developers
 
-# ```bash
+School of Information Technology
 
-# git clone https://github.com/Nelangelocauan/lutong-pinoy.git
+University of Baguio
 
-# cd lutong-pinoy
-
-# ```
-
-# 
-
-# \### Step 2: Install dependencies
-
-# 
-
-# ```bash
-
-# composer install
-
-# ```
-
-# 
-
-# \### Step 3: Configure the environment
-
-# 
-
-# For Windows PowerShell:
-
-# 
-
-# ```powershell
-
-# Copy-Item .env.example .env
-
-# php artisan key:generate
-
-# ```
-
-# 
-
-# \### Step 4: Prepare the database
-
-# 
-
-# ```powershell
-
-# if (!(Test-Path database/database.sqlite)) {
-
-# &#x20;   New-Item database/database.sqlite -ItemType File
-
-# }
-
-# php artisan migrate --seed
-
-# ```
-
-# 
-
-# \### Step 5: Run the application
-
-# 
-
-# ```bash
-
-# php artisan serve
-
-# ```
-
-# 
-
-# Open the following address in your browser:
-
-# 
-
-# http://127.0.0.1:8000
-
-# 
-
-# The project includes precompiled CSS, so installing Node.js dependencies is not required for the standard local installation.
-
-# 
-
-# \## Demo Accounts
-
-# 
-
-# | Role | Email | Password |
-
-# |---|---|---|
-
-# | Administrator | admin@lutongpinoy.test | DemoAdmin2026! |
-
-# | Regular User | cook@lutongpinoy.test | DemoCook2026! |
-
-# 
-
-# These accounts are provided for local academic demonstration purposes only.
-
-# 
-
-# \## Database Relationships
-
-# 
-
-# The system implements Laravel Eloquent relationships to organize and manage recipe information.
-
-# 
-
-# | Relationship | Type |
-
-# |---|---|
-
-# | User to Recipes | One-to-Many |
-
-# | Recipe to User | Many-to-One |
-
-# | Recipes to Categories | Many-to-Many |
-
-# | Recipes to Ingredients | Many-to-Many |
-
-# | Users to Favorite Recipes | Many-to-Many |
-
-# 
-
-# \### Pivot Tables
-
-# 
-
-# \- `category\_recipe`
-
-# \- `ingredient\_recipe`
-
-# \- `favorites`
-
-# 
-
-# The ingredient pivot table also stores ingredient amounts and positions.
-
-# 
-
-# \## Entity Relationship Diagram
-
-# 
-
-# !\[Entity Relationship Diagram](docs/erd.png)
-
-# 
-
-# \## System Screenshots
-
-# 
-
-# \### Login Page
-
-# 
-
-# !\[Login Page](docs/screenshots/login.png)
-
-# 
-
-# \### Registration Page
-
-# 
-
-# !\[Registration Page](docs/screenshots/register.png)
-
-# 
-
-# \### About Page
-
-# 
-
-# !\[About Page](docs/screenshots/about.png)
-
-# 
-
-# \## System Testing
-
-# 
-
-# To execute the automated Laravel tests, run:
-
-# 
-
-# ```bash
-
-# php artisan test
-
-# ```
-
-# 
-
-# The project includes functional tests and supporting test documentation.
-
-# 
-
-# \## Project Documentation
-
-# 
-
-# \- \[Entity Relationship Diagram](docs/erd.png)
-
-# \- \[Technical Documentation](docs/technical-document.md)
-
-# \- \[System Test Log](docs/test-log.csv)
-
-# \- \[Registered Routes](docs/routes.json)
-
-# \- \[System Screenshots](docs/screenshots)
-
-# \- \[Recipe Sources](docs/RECIPE-SOURCES.md)
-
-# \- \[Image Credits](docs/IMAGE-CREDITS.md)
-
-# 
-
-# \## Acknowledgments
-
-# 
-
-# Our group developed this project using Laravel and other open-source technologies. We acknowledge the original starter project, recipe reference websites, and learning resources that contributed to the development of our system.
-
-# 
-
-# Recipe images are AI-generated illustrations intended for educational and demonstration purposes.
-
-# 
-
-# \## Academic Purpose
-
-# 
-
-# This project was developed as a final academic requirement under the School of Information Technology at the University of Baguio.
-
-# 
-
-# Lutong Pinoy aims to demonstrate our understanding of web development, database management, authentication, CRUD operations, and Laravel Eloquent relationships.
-
-
-
+This project was developed for academic purposes.
