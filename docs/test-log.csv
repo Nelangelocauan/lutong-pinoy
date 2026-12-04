@@ -1,0 +1,19 @@
+ID,Case,Status,Evidence / next action
+T01,PHP source lint,PASS,"All app, migration, route, bootstrap and test PHP sources parsed; php-lint.txt."
+T02,Compile Blade templates and lint compiled PHP,PASS,blade-check.txt; compilation successful. (V5 historical check; V6 runtime not rerun.)
+T03,Route registration,PASS,20 application routes plus 3 framework routes; routes.json. (V5 historical check; V6 runtime not rerun.)
+T04,116 unique recipes and local image paths,PASS,116 distinct WebP files decoded and required seed fields checked.
+T05,Ingredient parsing examples,PASS,ingredient-check.txt; common quantities and singular aliases.
+T06,Guest login/register/about GET,PASS,HTTP 200; screenshots from actual HTML with array sessions/cache. (V5 historical check; V6 runtime not rerun.)
+T07,Migrations and seeding,BLOCKED,PHP PDO SQLite driver missing; migrate returned could not find driver.
+T08,PHPUnit feature suite,BLOCKED,"PHP dom, mbstring and xmlwriter extensions unavailable."
+T09,"Catalog, category and ingredient filter",NOT RUN,Run test_catalog_seed_and_relations after setup.
+T10,Guest write authorization and registration/login,NOT RUN,Run guest and registration tests.
+T11,Validation and owner CRUD,NOT RUN,Run validation and owner CRUD tests.
+T12,Non-owner and admin access,NOT RUN,Run non-owner/admin test.
+T13,Many-to-many favorites and uniqueness,NOT RUN,Run favorites test.
+T14,Upload new photo and replace/delete,NOT RUN,Manual browser test; check 4 MB upload limit and invalid SVG rejection.
+T15,Live responsive screenshots of database-backed routes,NOT RUN,"Capture home, detail, invalid recipe form, My Kitchen, favorites/admin."
+T16,JavaScript syntax,PASS,node --check public/js/recipe-search.js
+T17,"AJAX filter, pagination and rapid typing",NOT RUN,Run php artisan test and browser checks on installed V7.
+T18,Seed repeat and recipe reference display,NOT RUN,Run test_research_sources_and_repeat_seed after setup.

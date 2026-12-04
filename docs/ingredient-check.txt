@@ -1,0 +1,5 @@
+4 cloves garlic => ["garlic","4 cloves"]
+1/4 cup soy sauce => ["soy sauce","1\/4 cup"]
+1 thumb ginger => ["ginger","1 thumb"]
+2 onions => ["onion","2"]
+garlic | 2 cloves => ["garlic","2 cloves"]

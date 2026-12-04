@@ -1,0 +1,1162 @@
+[
+  {
+    "title": "Chicken Adobo",
+    "category": "Chicken",
+    "description": "A savory vinegar and soy sauce braise.",
+    "ingredients": "500 g chicken\n1/4 cup soy sauce\n1/4 cup vinegar\n4 cloves garlic\n2 bay leaves\n1/2 cup water",
+    "instructions": "Combine chicken, soy sauce and garlic.\nAdd vinegar, water and bay leaves; bring to a boil.\nSimmer until chicken reaches 74°C internally and sauce reduces.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/chicken-adobo.webp"
+  },
+  {
+    "title": "Pork Sinigang",
+    "category": "Pork",
+    "description": "A comforting sour tamarind soup.",
+    "ingredients": "500 g pork ribs\n1 onion\n2 tomatoes\n1.5 L water\nTamarind seasoning to taste\nRadish and kangkong",
+    "instructions": "Simmer pork in water with onion and tomatoes until tender.\nAdd radish and tamarind seasoning.\nAdd kangkong and cook until tender.",
+    "minutes": 75,
+    "servings": 4,
+    "image_path": "images/recipes/pork-sinigang.webp"
+  },
+  {
+    "title": "Beef Caldereta",
+    "category": "Beef",
+    "description": "Rich tomato-based beef stew.",
+    "ingredients": "500 g beef cubes\n1 onion\n3 cloves garlic\n1 cup tomato sauce\n2 potatoes\n1 carrot\n2 cups water",
+    "instructions": "Brown beef with onion and garlic.\nAdd tomato sauce and water; simmer until tender.\nAdd vegetables and cook until soft.",
+    "minutes": 100,
+    "servings": 4,
+    "image_path": "images/recipes/beef-caldereta.webp"
+  },
+  {
+    "title": "Sinigang na Hipon",
+    "category": "Seafood",
+    "description": "Light and tangy shrimp soup.",
+    "ingredients": "500 g shrimp\n1 L water\n2 tomatoes\n1 onion\nTamarind seasoning\nKangkong",
+    "instructions": "Boil onion and tomatoes in water.\nAdd tamarind seasoning and vegetables.\nAdd shrimp and cook until opaque and firm.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/sinigang-na-hipon.webp"
+  },
+  {
+    "title": "Pinakbet",
+    "category": "Vegetables",
+    "description": "Mixed vegetables with bagoong.",
+    "ingredients": "1 eggplant\n1 bitter melon\n200 g squash\n100 g okra\n1 onion\nBagoong to taste",
+    "instructions": "Sauté onion and bagoong.\nAdd squash and a little water.\nAdd remaining vegetables and simmer until tender.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/pinakbet.webp"
+  },
+  {
+    "title": "Leche Flan",
+    "category": "Desserts",
+    "description": "Silky caramel custard.",
+    "ingredients": "6 egg yolks\n200 ml condensed milk\n200 ml evaporated milk\n1/2 cup sugar",
+    "instructions": "Melt sugar carefully in a pan and pour into a heatproof mold.\nMix yolks and milk gently; strain into mold.\nCover and steam until custard is set and reaches 71°C; chill before serving.",
+    "minutes": 50,
+    "servings": 6,
+    "image_path": "images/recipes/leche-flan.webp"
+  },
+  {
+    "title": "Chicken Tinola",
+    "category": "Chicken",
+    "minutes": 45,
+    "servings": 4,
+    "description": "Ginger chicken soup with green papaya.",
+    "ingredients": "500 g chicken\n1 thumb ginger\n1 onion\n1 green papaya\n1 L water\n1 cup malunggay",
+    "instructions": "Sauté ginger and onion, then chicken.\nAdd water and simmer until chicken reaches 74°C.\nAdd papaya until tender, then malunggay.",
+    "image_path": "images/recipes/chicken-tinola.webp"
+  },
+  {
+    "title": "Chicken Inasal",
+    "category": "Chicken",
+    "minutes": 50,
+    "servings": 4,
+    "description": "Bacolod-style grilled chicken.",
+    "ingredients": "600 g chicken\n3 tbsp calamansi juice\n2 tbsp vinegar\n2 cloves garlic\n1 tbsp annatto oil",
+    "instructions": "Marinate chicken in calamansi, vinegar and garlic in the refrigerator.\nGrill over medium heat, brushing with annatto oil.\nCook to 74°C internally.",
+    "image_path": "images/recipes/chicken-inasal.webp"
+  },
+  {
+    "title": "Chicken Afritada",
+    "category": "Chicken",
+    "minutes": 50,
+    "servings": 4,
+    "description": "Chicken stew with tomato and vegetables.",
+    "ingredients": "500 g chicken\n1 cup tomato sauce\n2 potatoes\n1 carrot\n1 onion\n1 cup water",
+    "instructions": "Brown chicken and onion.\nAdd sauce and water and simmer.\nAdd vegetables and cook until tender and chicken reaches 74°C.",
+    "image_path": "images/recipes/chicken-afritada.webp"
+  },
+  {
+    "title": "Chicken Pastel",
+    "category": "Chicken",
+    "minutes": 45,
+    "servings": 4,
+    "description": "Creamy chicken and mushroom stew.",
+    "ingredients": "500 g chicken\n1 cup mushrooms\n1 carrot\n1 cup milk\n1 tbsp flour\n1 tbsp butter",
+    "instructions": "Brown chicken in butter.\nAdd vegetables and flour, then gradually stir in milk.\nSimmer until thickened and chicken reaches 74°C.",
+    "image_path": "images/recipes/chicken-pastel.webp"
+  },
+  {
+    "title": "Pork Sisig",
+    "category": "Pork",
+    "minutes": 60,
+    "servings": 4,
+    "description": "Tangy chopped pork with onions.",
+    "ingredients": "500 g pork belly\n1 onion\n3 calamansi\n2 chilies\n1 tbsp soy sauce",
+    "instructions": "Simmer pork until tender, then grill until browned.\nChop and toss with onion, chili and soy sauce.\nHeat through and finish with calamansi.",
+    "image_path": "images/recipes/pork-sisig.webp"
+  },
+  {
+    "title": "Pork Menudo",
+    "category": "Pork",
+    "minutes": 60,
+    "servings": 4,
+    "description": "Tomato pork stew with potatoes.",
+    "ingredients": "500 g pork cubes\n1 cup tomato sauce\n2 potatoes\n1 carrot\n1 onion\n1 cup water",
+    "instructions": "Brown pork and onion.\nAdd tomato sauce and water and simmer until tender.\nAdd diced vegetables and cook until soft.",
+    "image_path": "images/recipes/pork-menudo.webp"
+  },
+  {
+    "title": "Pork Binagoongan",
+    "category": "Pork",
+    "minutes": 60,
+    "servings": 4,
+    "description": "Pork braised with fermented shrimp paste.",
+    "ingredients": "500 g pork belly\n2 tbsp bagoong\n2 tomatoes\n1 onion\n1 cup water\n1 eggplant",
+    "instructions": "Brown pork and sauté onion and tomatoes.\nAdd bagoong and water\n simmer until tender.\nAdd eggplant and cook through.",
+    "image_path": "images/recipes/pork-binagoongan.webp"
+  },
+  {
+    "title": "Bicol Express",
+    "category": "Pork",
+    "minutes": 50,
+    "servings": 4,
+    "description": "Spicy pork in coconut milk.",
+    "ingredients": "500 g pork belly\n400 ml coconut milk\n4 chilies\n1 tbsp bagoong\n1 onion",
+    "instructions": "Sauté onion, pork and bagoong.\nAdd coconut milk and simmer gently until pork is tender.\nAdd chilies and reduce sauce.",
+    "image_path": "images/recipes/bicol-express.webp"
+  },
+  {
+    "title": "Lechon Kawali",
+    "category": "Pork",
+    "minutes": 90,
+    "servings": 4,
+    "description": "Crispy fried pork belly.",
+    "ingredients": "600 g pork belly\n1 tsp salt\n2 bay leaves\nwater\nfrying oil",
+    "instructions": "Simmer pork with salt and bay leaves until tender.\nDrain, cool and pat completely dry.\nCarefully fry in hot oil until crisp\n drain before slicing.",
+    "image_path": "images/recipes/lechon-kawali.webp"
+  },
+  {
+    "title": "Beef Nilaga",
+    "category": "Beef",
+    "minutes": 120,
+    "servings": 4,
+    "description": "Clear beef broth with cabbage and potatoes.",
+    "ingredients": "600 g beef shank\n1 onion\n2 potatoes\n1/2 cabbage\n1.5 L water\npeppercorns",
+    "instructions": "Simmer beef with onion and peppercorns until tender.\nAdd potatoes and cook until soft.\nAdd cabbage and season to taste.",
+    "image_path": "images/recipes/beef-nilaga.webp"
+  },
+  {
+    "title": "Kare-Kare",
+    "category": "Beef",
+    "minutes": 150,
+    "servings": 4,
+    "description": "Peanut stew with beef and vegetables.",
+    "ingredients": "600 g beef shank\n1/2 cup peanut butter\n1 eggplant\n100 g string beans\n1 cup pechay\n1 tbsp annatto",
+    "instructions": "Simmer beef until tender.\nStir peanut butter and annatto into broth.\nAdd vegetables and cook until tender\n serve with bagoong if desired.",
+    "image_path": "images/recipes/kare-kare.webp"
+  },
+  {
+    "title": "Beef Tapa",
+    "category": "Beef",
+    "minutes": 30,
+    "servings": 4,
+    "description": "Savory breakfast beef slices.",
+    "ingredients": "500 g thin beef slices\n3 tbsp soy sauce\n2 tbsp calamansi\n3 cloves garlic\n1 tsp sugar",
+    "instructions": "Marinate beef in the refrigerator with seasonings.\nDrain and pan-fry in batches until cooked.\nServe with garlic rice.",
+    "image_path": "images/recipes/beef-tapa.webp"
+  },
+  {
+    "title": "Bistek Tagalog",
+    "category": "Beef",
+    "minutes": 45,
+    "servings": 4,
+    "description": "Soy-calamansi beef with onion rings.",
+    "ingredients": "500 g beef slices\n3 tbsp soy sauce\n3 tbsp calamansi\n2 onions\n1/2 cup water",
+    "instructions": "Marinate beef in soy and calamansi in the refrigerator.\nBrown beef, add marinade and water, and simmer until tender.\nCook onion rings in sauce and serve.",
+    "image_path": "images/recipes/bistek-tagalog.webp"
+  },
+  {
+    "title": "Paksiw na Bangus",
+    "category": "Seafood",
+    "minutes": 30,
+    "servings": 4,
+    "description": "Milkfish simmered in vinegar and ginger.",
+    "ingredients": "500 g bangus\n1/2 cup vinegar\n1/2 cup water\n1 thumb ginger\n1 eggplant\n2 chilies",
+    "instructions": "Place fish, ginger, vinegar and water in a pot.\nBring to a simmer and add eggplant and chilies.\nCook until fish is opaque and reaches 63°C.",
+    "image_path": "images/recipes/paksiw-na-bangus.webp"
+  },
+  {
+    "title": "Ginataang Tilapia",
+    "category": "Seafood",
+    "minutes": 35,
+    "servings": 4,
+    "description": "Tilapia in coconut milk.",
+    "ingredients": "500 g tilapia\n400 ml coconut milk\n1 onion\n1 thumb ginger\n1 cup pechay",
+    "instructions": "Simmer coconut milk with onion and ginger.\nAdd fish and cook gently to 63°C.\nAdd pechay and cook until wilted.",
+    "image_path": "images/recipes/ginataang-tilapia.webp"
+  },
+  {
+    "title": "Garlic Butter Shrimp",
+    "category": "Seafood",
+    "minutes": 20,
+    "servings": 4,
+    "description": "Shrimp tossed in garlic butter.",
+    "ingredients": "500 g shrimp\n3 tbsp butter\n5 cloves garlic\n1 tbsp calamansi",
+    "instructions": "Melt butter and sauté garlic.\nAdd shrimp and cook until opaque and firm.\nFinish with calamansi.",
+    "image_path": "images/recipes/garlic-butter-shrimp.webp"
+  },
+  {
+    "title": "Tortang Talong",
+    "category": "Vegetables",
+    "minutes": 30,
+    "servings": 4,
+    "description": "Grilled eggplant omelet.",
+    "ingredients": "4 eggplants\n4 eggs\n1/2 tsp salt\n2 tbsp oil",
+    "instructions": "Grill eggplants until soft and peel.\nFlatten and dip in beaten seasoned eggs.\nPan-fry both sides until eggs are fully set.",
+    "image_path": "images/recipes/tortang-talong.webp"
+  },
+  {
+    "title": "Ginisang Monggo",
+    "category": "Vegetables",
+    "minutes": 55,
+    "servings": 4,
+    "description": "Mung bean stew with greens.",
+    "ingredients": "1 cup mung beans\n1 onion\n2 tomatoes\n3 cloves garlic\n1 cup malunggay\n4 cups water",
+    "instructions": "Simmer mung beans until soft.\nSauté garlic, onion and tomatoes and add beans.\nSimmer and stir in malunggay.",
+    "image_path": "images/recipes/ginisang-monggo.webp"
+  },
+  {
+    "title": "Laing",
+    "category": "Vegetables",
+    "minutes": 60,
+    "servings": 4,
+    "description": "Dried taro leaves in coconut milk.",
+    "ingredients": "100 g dried taro leaves\n600 ml coconut milk\n1 thumb ginger\n2 chilies\n1 tbsp bagoong",
+    "instructions": "Simmer coconut milk with ginger and bagoong.\nAdd dried taro leaves and simmer thoroughly until very tender.\nAdd chilies and reduce sauce\n do not eat undercooked taro leaves.",
+    "image_path": "images/recipes/laing.webp"
+  },
+  {
+    "title": "Chopsuey",
+    "category": "Vegetables",
+    "minutes": 25,
+    "servings": 4,
+    "description": "Mixed vegetables in light savory sauce.",
+    "ingredients": "1 carrot\n1 cup cauliflower\n1 cup cabbage\n1 bell pepper\n1 tbsp soy sauce\n1 tsp cornstarch",
+    "instructions": "Sauté vegetables, starting with carrots.\nAdd soy sauce and a little water.\nStir in cornstarch slurry and cook until glossy.",
+    "image_path": "images/recipes/chopsuey.webp"
+  },
+  {
+    "title": "Turon",
+    "category": "Desserts",
+    "minutes": 25,
+    "servings": 4,
+    "description": "Crispy banana spring rolls.",
+    "ingredients": "4 saba bananas\n8 lumpia wrappers\n1/4 cup brown sugar\nfrying oil",
+    "instructions": "Slice bananas and coat lightly with sugar.\nWrap and seal each roll.\nFry until golden and drain.",
+    "image_path": "images/recipes/turon.webp"
+  },
+  {
+    "title": "Biko",
+    "category": "Desserts",
+    "minutes": 60,
+    "servings": 6,
+    "description": "Sticky rice with coconut caramel.",
+    "ingredients": "2 cups glutinous rice\n400 ml coconut milk\n3/4 cup brown sugar\n2 cups water",
+    "instructions": "Cook rice in water until tender.\nSimmer coconut milk and sugar until thickened.\nFold in rice and cook until sticky\n cool before slicing.",
+    "image_path": "images/recipes/biko.webp"
+  },
+  {
+    "title": "Maja Blanca",
+    "category": "Desserts",
+    "minutes": 30,
+    "servings": 6,
+    "description": "Coconut and corn pudding.",
+    "ingredients": "400 ml coconut milk\n1 cup milk\n1/2 cup cornstarch\n1/3 cup sugar\n1/2 cup corn",
+    "instructions": "Combine coconut milk, sugar and corn and heat.\nMix cornstarch with cold milk and stir into pot.\nCook until thick, pour into mold and chill.",
+    "image_path": "images/recipes/maja-blanca.webp"
+  },
+  {
+    "title": "Champorado",
+    "category": "Desserts",
+    "minutes": 35,
+    "servings": 4,
+    "description": "Chocolate sticky rice porridge.",
+    "ingredients": "1 cup glutinous rice\n4 cups water\n3 tbsp cocoa powder\n1/4 cup sugar\nmilk to serve",
+    "instructions": "Simmer rice in water until soft.\nStir in cocoa and sugar and cook until creamy.\nServe with milk.",
+    "image_path": "images/recipes/champorado.webp"
+  },
+  {
+    "title": "Chicken Curry",
+    "category": "Chicken",
+    "description": "Chicken simmered in a mellow coconut curry.",
+    "ingredients": "chicken | 500 g\ncoconut milk | 400 ml\ncurry powder | 2 tbsp\npotato | 2\ncarrot | 1\nonion | 1\ngarlic | 3 cloves\noil | 1 tbsp",
+    "instructions": "Brown chicken in oil with onion and garlic.\nStir in curry powder, coconut milk and vegetables.\nSimmer until vegetables are tender and chicken reaches 74°C.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/chicken-curry.webp"
+  },
+  {
+    "title": "Chicken Sopas",
+    "category": "Chicken",
+    "description": "Creamy Filipino macaroni soup.",
+    "ingredients": "chicken | 300 g\nelbow macaroni | 200 g\nchicken stock | 1 L\nevaporated milk | 200 ml\ncarrot | 1\ncabbage | 1 cup\nonion | 1",
+    "instructions": "Simmer chicken in stock until cooked to 74°C\nshred.\nCook macaroni and carrot in stock until tender.\nAdd chicken, cabbage and milk\nsimmer gently and season.",
+    "minutes": 40,
+    "servings": 4,
+    "image_path": "images/recipes/chicken-sopas.webp"
+  },
+  {
+    "title": "Arroz Caldo",
+    "category": "Chicken",
+    "description": "Ginger-scented chicken rice porridge.",
+    "ingredients": "chicken | 400 g\nrice | 1 cup\nginger | 30 g\ngarlic | 4 cloves\nonion | 1\nchicken stock | 1.5 L\nfish sauce | 1 tbsp\ncalamansi | 4",
+    "instructions": "Sauté garlic, onion and ginger\nadd chicken and rice.\nPour in stock and simmer, stirring, until rice is creamy and chicken reaches 74°C.\nSeason with fish sauce and serve with calamansi.",
+    "minutes": 50,
+    "servings": 4,
+    "image_path": "images/recipes/arroz-caldo.webp"
+  },
+  {
+    "title": "Adobong Puti",
+    "category": "Chicken",
+    "description": "White chicken adobo with vinegar and garlic.",
+    "ingredients": "chicken | 600 g\ncane vinegar | 1/3 cup\ngarlic | 6 cloves\nbay leaf | 2\npeppercorn | 1 tsp\nsalt | 1 tsp\nwater | 1 cup",
+    "instructions": "Combine chicken, garlic, vinegar, salt and spices.\nAdd water and simmer covered until chicken reaches 74°C.\nUncover and reduce the sauce.",
+    "minutes": 50,
+    "servings": 4,
+    "image_path": "images/recipes/adobong-puti.webp"
+  },
+  {
+    "title": "Crispy Pata",
+    "category": "Pork",
+    "description": "Crisp pork knuckle with tender meat inside.",
+    "ingredients": "pork knuckle | 1.2 kg\nbay leaf | 3\npeppercorn | 1 tsp\nsalt | 1 tbsp\noil | for frying\nwater | to cover",
+    "instructions": "Simmer knuckle with salt and spices until tender.\nDrain and refrigerate uncovered until surface is dry\npat dry.\nDeep-fry carefully in a large pot with ample headroom until crisp and hot throughout\ndrain.",
+    "minutes": 150,
+    "servings": 6,
+    "image_path": "images/recipes/crispy-pata.webp"
+  },
+  {
+    "title": "Dinuguan",
+    "category": "Pork",
+    "description": "Savory pork and vinegar stew made with fresh pork blood.",
+    "ingredients": "pork shoulder | 500 g\nfresh food-grade pork blood | 250 ml\nvinegar | 1/3 cup\nonion | 1\ngarlic | 4 cloves\ngreen chili | 2\nwater | 1 cup",
+    "instructions": "Sauté onion, garlic and diced pork.\nAdd vinegar and water\nsimmer until pork is tender.\nStir in blood and chilies\nsimmer thoroughly while stirring until fully cooked and thickened.",
+    "minutes": 55,
+    "servings": 4,
+    "image_path": "images/recipes/dinuguan.webp"
+  },
+  {
+    "title": "Beef Mechado",
+    "category": "Beef",
+    "description": "Tomato-braised beef with potatoes and citrus.",
+    "ingredients": "beef chuck | 600 g\ntomato sauce | 250 ml\npotato | 2\nonion | 1\ngarlic | 4 cloves\nsoy sauce | 2 tbsp\ncalamansi juice | 2 tbsp\nwater | 2 cups",
+    "instructions": "Brown beef with onion and garlic.\nAdd tomato sauce, soy sauce, calamansi and water\nsimmer until tender.\nAdd potatoes and cook until soft.",
+    "minutes": 100,
+    "servings": 4,
+    "image_path": "images/recipes/beef-mechado.webp"
+  },
+  {
+    "title": "Pork Giniling",
+    "category": "Pork",
+    "description": "Ground pork with diced vegetables in tomato sauce.",
+    "ingredients": "ground pork | 500 g\npotato | 2\ncarrot | 1\ntomato sauce | 200 ml\nonion | 1\ngarlic | 3 cloves\npeas | 1/2 cup",
+    "instructions": "Sauté onion and garlic\nbrown pork until cooked.\nAdd tomato sauce, potatoes and carrot with a splash of water.\nSimmer until vegetables soften and pork reaches 71°C\nadd peas.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/pork-giniling.webp"
+  },
+  {
+    "title": "Longsilog",
+    "category": "Pork",
+    "description": "Filipino sausage, garlic rice and fried egg.",
+    "ingredients": "longganisa | 4 links\ncooked rice | 2 cups\ngarlic | 4 cloves\negg | 2\noil | 2 tbsp",
+    "instructions": "Cook sausage with a little water, then brown until cooked through (71°C for pork).\nFry garlic and stir in rice until steaming hot.\nFry eggs until set and serve together.",
+    "minutes": 25,
+    "servings": 2,
+    "image_path": "images/recipes/longsilog.webp"
+  },
+  {
+    "title": "Bangsilog",
+    "category": "Seafood",
+    "description": "Fried milkfish served with garlic rice and egg.",
+    "ingredients": "boneless bangus | 2 portions\ncooked rice | 2 cups\ngarlic | 4 cloves\negg | 2\nvinegar | 2 tbsp\noil | 2 tbsp",
+    "instructions": "Marinate bangus in vinegar and garlic briefly, then pat dry.\nPan-fry fish until it flakes and reaches 63°C.\nFry rice with garlic and cook eggs until set\nplate together.",
+    "minutes": 25,
+    "servings": 2,
+    "image_path": "images/recipes/bangsilog.webp"
+  },
+  {
+    "title": "Tocilog",
+    "category": "Pork",
+    "description": "Sweet cured pork with garlic rice and eggs.",
+    "ingredients": "pork tocino | 300 g\ncooked rice | 2 cups\ngarlic | 3 cloves\negg | 2\noil | 1 tbsp\nwater | 1/4 cup",
+    "instructions": "Simmer tocino with water then brown lightly, cooking through.\nFry garlic and rice until hot.\nCook eggs until set and serve with tocino.",
+    "minutes": 25,
+    "servings": 2,
+    "image_path": "images/recipes/tocilog.webp"
+  },
+  {
+    "title": "Sweet and Sour Fish",
+    "category": "Seafood",
+    "description": "Crisp fish pieces coated in a colorful sweet-sour sauce.",
+    "ingredients": "fish fillet | 500 g\ncornstarch | 1/2 cup\nbell pepper | 1\nonion | 1\npineapple chunks | 1/2 cup\nvinegar | 3 tbsp\nsugar | 2 tbsp\nketchup | 2 tbsp\noil | for frying",
+    "instructions": "Cut fish into bite-sized pieces, coat in cornstarch and fry to 63°C.\nSauté onion and pepper; add pineapple, vinegar, sugar and ketchup with a splash of water.\nSimmer until slightly thickened and toss with fish just before serving.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/sweet-and-sour-fish.webp"
+  },
+  {
+    "title": "Inihaw na Liempo",
+    "category": "Pork",
+    "description": "Smoky grilled pork belly with a tangy marinade.",
+    "ingredients": "pork belly | 600 g\nsoy sauce | 1/4 cup\ncalamansi juice | 3 tbsp\ngarlic | 4 cloves\nbrown sugar | 1 tbsp\npepper | 1 tsp",
+    "instructions": "Marinate pork in refrigerator for at least 30 minutes.\nGrill over medium heat, turning, until browned and cooked to at least 63°C.\nRest for 3 minutes before slicing\nserve with dipping vinegar.",
+    "minutes": 40,
+    "servings": 4,
+    "image_path": "images/recipes/inihaw-na-liempo.webp"
+  },
+  {
+    "title": "Inihaw na Bangus",
+    "category": "Seafood",
+    "description": "Grilled milkfish stuffed with tomato and onion.",
+    "ingredients": "bangus | 1 whole cleaned\ntomato | 2\nonion | 1\nginger | 1 tbsp\nsalt | 1 tsp\noil | 1 tbsp",
+    "instructions": "Stuff cleaned fish with chopped tomato, onion and ginger.\nBrush with oil and grill over medium heat.\nCook until fish reaches 63°C and flesh flakes\nremove bones while eating.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/inihaw-na-bangus.webp"
+  },
+  {
+    "title": "Inihaw na Tilapia",
+    "category": "Seafood",
+    "description": "Simply grilled whole tilapia.",
+    "ingredients": "tilapia | 2 cleaned\nsalt | 1 tsp\ncalamansi | 4\noil | 1 tbsp\nginger | 1 tbsp",
+    "instructions": "Season cleaned fish with salt, ginger and calamansi.\nBrush with oil and grill on both sides.\nCook until flesh flakes and reaches 63°C\nserve hot.",
+    "minutes": 30,
+    "servings": 2,
+    "image_path": "images/recipes/inihaw-na-tilapia.webp"
+  },
+  {
+    "title": "Rellenong Bangus",
+    "category": "Seafood",
+    "description": "Milkfish stuffed with seasoned fish and vegetables.",
+    "ingredients": "bangus | 1 whole\ncarrot | 1\nonion | 1\ngarlic | 3 cloves\nraisins | 2 tbsp\negg | 1\noil | 2 tbsp",
+    "instructions": "Carefully remove fish flesh and debone, keeping skin intact.\nCook flaked fish with vegetables\ncool briefly and mix with egg and raisins.\nStuff skin, secure opening and pan-fry or bake until filling reaches 74°C.",
+    "minutes": 80,
+    "servings": 4,
+    "image_path": "images/recipes/rellenong-bangus.webp"
+  },
+  {
+    "title": "Gising-Gising",
+    "category": "Vegetables",
+    "description": "Spicy coconut green beans with ground pork.",
+    "ingredients": "green beans | 400 g\nground pork | 200 g\ncoconut milk | 400 ml\ngarlic | 4 cloves\nonion | 1\nchili | 2\nshrimp paste | 1 tbsp",
+    "instructions": "Sauté pork with garlic and onion until cooked.\nAdd shrimp paste, coconut milk and chili\nsimmer.\nAdd chopped beans and cook until tender-crisp.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/gising-gising.webp"
+  },
+  {
+    "title": "Halabos na Hipon",
+    "category": "Seafood",
+    "description": "Shrimp gently cooked in its own juices.",
+    "ingredients": "shrimp | 500 g\nsalt | 1/2 tsp\ngarlic | 3 cloves\nwater | 2 tbsp",
+    "instructions": "Rinse and drain shrimp.\nCook with garlic, salt and water in a covered pan.\nToss until shrimp are opaque, firm and cooked through\nserve immediately.",
+    "minutes": 15,
+    "servings": 4,
+    "image_path": "images/recipes/halabos-na-hipon.webp"
+  },
+  {
+    "title": "Camaron Rebosado",
+    "category": "Seafood",
+    "description": "Batter-fried shrimp with a crisp coating.",
+    "ingredients": "shrimp | 400 g peeled\nflour | 1/2 cup\ncornstarch | 1/4 cup\negg | 1\nwater | 1/3 cup\nsalt | 1/2 tsp\noil | for frying",
+    "instructions": "Pat shrimp dry and season.\nWhisk flour, cornstarch, egg and water\ndip shrimp.\nFry in batches until golden and shrimp are opaque and firm\ndrain.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/camaron-rebosado.webp"
+  },
+  {
+    "title": "Pinangat na Isda",
+    "category": "Seafood",
+    "description": "Fish simmered with tart tomatoes and citrus.",
+    "ingredients": "fish | 500 g\ntomato | 3\nginger | 20 g\nonion | 1\ncalamansi juice | 3 tbsp\nwater | 1 cup\nsalt | 1 tsp",
+    "instructions": "Layer fish with tomatoes, ginger and onion in a pot.\nAdd calamansi, salt and water\ncover and simmer gently.\nCook until fish reaches 63°C and serve with rice.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/pinangat-na-isda.webp"
+  },
+  {
+    "title": "Paksiw na Lechon",
+    "category": "Pork",
+    "description": "Leftover roast pork in a sweet-sour sauce.",
+    "ingredients": "cooked lechon | 500 g\nlechon sauce | 1 cup\nvinegar | 1/4 cup\ngarlic | 4 cloves\nbay leaf | 2\nwater | 1 cup",
+    "instructions": "Combine sauce, vinegar, garlic and bay leaves.\nAdd properly refrigerated leftover lechon and simmer.\nHeat to 74°C and reduce sauce to desired thickness.",
+    "minutes": 40,
+    "servings": 4,
+    "image_path": "images/recipes/paksiw-na-lechon.webp"
+  },
+  {
+    "title": "Escabeche",
+    "category": "Seafood",
+    "description": "Fried fish topped with sweet-sour ginger vegetables.",
+    "ingredients": "fish | 500 g\ncarrot | 1\nbell pepper | 1\nginger | 20 g\nvinegar | 1/4 cup\nsugar | 2 tbsp\ncornstarch | 1 tbsp\noil | for frying",
+    "instructions": "Fry seasoned fish until cooked to 63°C.\nSauté vegetables and ginger\nadd vinegar, sugar and water.\nThicken with dissolved cornstarch and pour over fish.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/escabeche.webp"
+  },
+  {
+    "title": "Sinanglay na Tilapia",
+    "category": "Seafood",
+    "description": "Tilapia wrapped in leafy greens and simmered in coconut milk.",
+    "ingredients": "tilapia | 2 cleaned\npechay | 8 leaves\ntomato | 2\nonion | 1\ncoconut milk | 400 ml\nginger | 20 g\nchili | 2",
+    "instructions": "Stuff fish with tomato, onion and ginger.\nWrap with pechay and secure with cooking twine.\nSimmer in coconut milk with chili until fish reaches 63°C.",
+    "minutes": 40,
+    "servings": 4,
+    "image_path": "images/recipes/sinanglay-na-tilapia.webp"
+  },
+  {
+    "title": "Tinolang Isda",
+    "category": "Seafood",
+    "description": "Clear ginger fish soup with vegetables.",
+    "ingredients": "fish | 500 g\nginger | 30 g\nonion | 1\ntomato | 2\nmalunggay | 1 cup\nwater | 1 L\nfish sauce | 1 tbsp",
+    "instructions": "Simmer ginger, tomato and onion in water.\nAdd fish and cook gently until 63°C.\nAdd malunggay and fish sauce just before serving.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/tinolang-isda.webp"
+  },
+  {
+    "title": "Nilagang Baboy",
+    "category": "Pork",
+    "description": "Clear pork soup with cabbage and potatoes.",
+    "ingredients": "pork ribs | 600 g\npotato | 2\ncabbage | 1/2 head\nonion | 1\npeppercorn | 1 tsp\nwater | 1.5 L",
+    "instructions": "Simmer pork with onion and peppercorns\nskim foam.\nCook until pork is tender\nadd potatoes.\nAdd cabbage and season before serving.",
+    "minutes": 75,
+    "servings": 4,
+    "image_path": "images/recipes/nilagang-baboy.webp"
+  },
+  {
+    "title": "Bulalo",
+    "category": "Beef",
+    "description": "Beef shank and marrow soup with corn.",
+    "ingredients": "beef shank | 1 kg\ncorn | 2 ears\ncabbage | 1/2 head\nonion | 1\npeppercorn | 1 tsp\nwater | 2 L",
+    "instructions": "Simmer beef shank with onion and peppercorns\nskim foam.\nContinue until meat is tender, adding water if needed.\nAdd corn and cabbage and season to taste.",
+    "minutes": 150,
+    "servings": 6,
+    "image_path": "images/recipes/bulalo.webp"
+  },
+  {
+    "title": "La Paz Batchoy",
+    "category": "Pork",
+    "description": "Iloilo-style noodle soup with pork and crunchy toppings.",
+    "ingredients": "pork shoulder | 400 g\npork liver | 100 g\nfresh egg noodles | 400 g\npork stock | 1.5 L\ngarlic | 5 cloves\nchicharon | 1/2 cup\nscallions | 2 stalks",
+    "instructions": "Simmer pork in stock until tender\nslice and cook liver thoroughly.\nCook noodles separately and drain.\nDivide noodles and meats, ladle hot stock and top with garlic and chicharon.",
+    "minutes": 90,
+    "servings": 4,
+    "image_path": "images/recipes/la-paz-batchoy.webp"
+  },
+  {
+    "title": "Lomi",
+    "category": "Pork",
+    "description": "Thick egg noodle soup with meat and vegetables.",
+    "ingredients": "thick egg noodles | 400 g\npork | 200 g\nchicken stock | 1 L\negg | 2\ncornstarch | 2 tbsp\ncarrot | 1\nonion | 1",
+    "instructions": "Sauté onion and pork until cooked.\nAdd stock, noodles and carrot\nsimmer until tender.\nThicken with cornstarch slurry and stir in beaten eggs until set.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/lomi.webp"
+  },
+  {
+    "title": "Chicken Mami",
+    "category": "Chicken",
+    "description": "Comforting chicken noodle soup.",
+    "ingredients": "chicken breast | 400 g\negg noodles | 300 g\nchicken stock | 1.5 L\ncarrot | 1\ncabbage | 1 cup\ngarlic | 3 cloves\nscallions | 2 stalks",
+    "instructions": "Poach chicken in stock to 74°C and shred.\nCook noodles separately\nsimmer vegetables in stock.\nServe noodles and chicken with hot broth and scallions.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/chicken-mami.webp"
+  },
+  {
+    "title": "Pancit Canton",
+    "category": "Chicken",
+    "description": "Stir-fried wheat noodles with chicken and vegetables.",
+    "ingredients": "canton noodles | 300 g\nchicken | 250 g\ncabbage | 2 cups\ncarrot | 1\nsoy sauce | 3 tbsp\ngarlic | 3 cloves\nstock | 2 cups",
+    "instructions": "Sauté garlic and chicken until cooked to 74°C.\nAdd vegetables, soy sauce and stock.\nAdd noodles and toss until tender and liquid absorbed.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/pancit-canton.webp"
+  },
+  {
+    "title": "Pancit Bihon",
+    "category": "Chicken",
+    "description": "Rice noodles tossed with chicken and vegetables.",
+    "ingredients": "bihon noodles | 250 g\nchicken | 250 g\ncarrot | 1\ncabbage | 2 cups\nsoy sauce | 3 tbsp\ngarlic | 3 cloves\nstock | 2 cups\ncalamansi | 4",
+    "instructions": "Soak noodles according to package instructions.\nSauté garlic and chicken until cooked to 74°C\nadd vegetables.\nAdd stock, soy sauce and noodles\ntoss until tender and serve with calamansi.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/pancit-bihon.webp"
+  },
+  {
+    "title": "Pancit Palabok",
+    "category": "Seafood",
+    "description": "Rice noodles with orange shrimp sauce and savory toppings.",
+    "ingredients": "rice noodles | 300 g\nshrimp | 250 g\nshrimp stock | 2 cups\nannatto powder | 1 tsp\ncornstarch | 2 tbsp\negg | 2 hard-boiled\nchicharon | 1/2 cup",
+    "instructions": "Cook noodles and drain.\nSimmer shrimp stock with annatto and cooked shrimp\nthicken with cornstarch slurry.\nTop noodles with hot sauce, eggs and chicharon.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/pancit-palabok.webp"
+  },
+  {
+    "title": "Sotanghon Guisado",
+    "category": "Chicken",
+    "description": "Glass noodles stir-fried with chicken and vegetables.",
+    "ingredients": "sotanghon | 200 g\nchicken | 250 g\ncarrot | 1\ncabbage | 2 cups\nsoy sauce | 2 tbsp\ngarlic | 3 cloves\nstock | 2 cups",
+    "instructions": "Soak noodles until pliable.\nSauté garlic and chicken until cooked\nadd vegetables and stock.\nToss noodles with sauce until tender and serve hot.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/sotanghon-guisado.webp"
+  },
+  {
+    "title": "Pancit Malabon",
+    "category": "Seafood",
+    "description": "Thick rice noodles with rich seafood sauce.",
+    "ingredients": "thick rice noodles | 350 g\nshrimp | 250 g\nsquid | 150 g\nshrimp stock | 2 cups\nannatto | 1 tsp\ncornstarch | 2 tbsp\negg | 2 boiled",
+    "instructions": "Cook noodles and drain.\nSimmer stock with annatto and thicken with cornstarch\ncook shrimp and squid thoroughly.\nToss noodles in sauce and top with seafood and sliced eggs.",
+    "minutes": 50,
+    "servings": 4,
+    "image_path": "images/recipes/pancit-malabon.webp"
+  },
+  {
+    "title": "Lugaw",
+    "category": "Vegetables",
+    "description": "Simple ginger rice porridge.",
+    "ingredients": "rice | 1 cup\nwater | 1.5 L\nginger | 20 g\ngarlic | 4 cloves\nonion | 1\nsalt | 1 tsp\nscallions | 2 stalks",
+    "instructions": "Sauté garlic, onion and ginger.\nAdd rice and water and simmer, stirring occasionally until thick.\nSeason and serve with scallions.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/lugaw.webp"
+  },
+  {
+    "title": "Ginataang Manok",
+    "category": "Chicken",
+    "description": "Chicken cooked in coconut milk with ginger.",
+    "ingredients": "chicken | 600 g\ncoconut milk | 400 ml\nginger | 20 g\ngarlic | 3 cloves\nonion | 1\ngreen papaya | 250 g\nmalunggay | 1 cup",
+    "instructions": "Sauté aromatics and chicken.\nAdd coconut milk and papaya\nsimmer gently until chicken reaches 74°C.\nStir in malunggay and season.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/ginataang-manok.webp"
+  },
+  {
+    "title": "Ginataang Hipon",
+    "category": "Seafood",
+    "description": "Shrimp and vegetables in creamy coconut sauce.",
+    "ingredients": "shrimp | 500 g\ncoconut milk | 400 ml\nsquash | 250 g\ngarlic | 3 cloves\nonion | 1\nchili | 1",
+    "instructions": "Sauté garlic and onion, add coconut milk and squash.\nSimmer until squash is tender.\nAdd shrimp and chili\ncook until opaque and firm.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/ginataang-hipon.webp"
+  },
+  {
+    "title": "Ginataang Kalabasa",
+    "category": "Vegetables",
+    "description": "Squash and string beans in coconut milk.",
+    "ingredients": "squash | 500 g\nstring beans | 200 g\ncoconut milk | 400 ml\nonion | 1\ngarlic | 3 cloves\nsalt | 1 tsp",
+    "instructions": "Sauté garlic and onion.\nAdd coconut milk and squash\nsimmer until nearly tender.\nAdd beans and simmer until cooked\nseason.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/ginataang-kalabasa.webp"
+  },
+  {
+    "title": "Tokwa't Baboy",
+    "category": "Pork",
+    "description": "Fried tofu and tender pork in vinegar-soy dressing.",
+    "ingredients": "firm tofu | 300 g\npork belly | 400 g\nvinegar | 1/4 cup\nsoy sauce | 3 tbsp\nred onion | 1\nchili | 1\noil | for frying",
+    "instructions": "Simmer pork until tender\ncut into cubes.\nPat tofu dry and fry until golden.\nToss with pork, vinegar, soy sauce, chopped onion and chili.",
+    "minutes": 60,
+    "servings": 4,
+    "image_path": "images/recipes/tokwa-t-baboy.webp"
+  },
+  {
+    "title": "Lechon Manok",
+    "category": "Chicken",
+    "description": "Filipino-style roasted whole chicken.",
+    "ingredients": "whole chicken | 1.4 kg\nlemongrass | 3 stalks\ngarlic | 6 cloves\nsoy sauce | 3 tbsp\ncalamansi juice | 3 tbsp\noil | 1 tbsp",
+    "instructions": "Rub chicken with soy sauce, garlic, calamansi and oil\nstuff with lemongrass.\nRoast at 190°C until thickest breast and thigh reach 74°C.\nRest 10 minutes before carving.",
+    "minutes": 100,
+    "servings": 6,
+    "image_path": "images/recipes/lechon-manok.webp"
+  },
+  {
+    "title": "Pinoy Fried Chicken",
+    "category": "Chicken",
+    "description": "Crunchy seasoned Filipino fried chicken.",
+    "ingredients": "chicken pieces | 800 g\nflour | 1 cup\ncornstarch | 1/4 cup\ngarlic powder | 1 tsp\nsalt | 1 tsp\npepper | 1 tsp\noil | for frying",
+    "instructions": "Season chicken with salt and pepper.\nCoat in flour, cornstarch and garlic powder.\nFry in batches until golden and internal temperature reaches 74°C\ndrain.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/pinoy-fried-chicken.webp"
+  },
+  {
+    "title": "Pork Barbecue",
+    "category": "Pork",
+    "description": "Sweet-savory grilled pork skewers.",
+    "ingredients": "pork shoulder | 600 g\nsoy sauce | 1/4 cup\nbanana ketchup | 1/4 cup\ncalamansi juice | 2 tbsp\nbrown sugar | 2 tbsp\ngarlic | 4 cloves",
+    "instructions": "Marinate pork cubes in refrigerator.\nThread onto skewers and grill, turning often.\nCook to at least 63°C and rest 3 minutes\nuse separate clean sauce for basting.",
+    "minutes": 40,
+    "servings": 4,
+    "image_path": "images/recipes/pork-barbecue.webp"
+  },
+  {
+    "title": "Pork Humba",
+    "category": "Pork",
+    "description": "Visayan sweet-salty braised pork belly.",
+    "ingredients": "pork belly | 600 g\nsoy sauce | 1/4 cup\nvinegar | 1/4 cup\nbrown sugar | 2 tbsp\nfermented black beans | 1 tbsp\ngarlic | 4 cloves\nwater | 2 cups",
+    "instructions": "Brown pork and garlic.\nAdd remaining ingredients and simmer until pork is tender.\nReduce sauce and serve with rice.",
+    "minutes": 90,
+    "servings": 4,
+    "image_path": "images/recipes/pork-humba.webp"
+  },
+  {
+    "title": "Pork Pochero",
+    "category": "Pork",
+    "description": "Tomato pork stew with saba bananas and vegetables.",
+    "ingredients": "pork shoulder | 600 g\ntomato sauce | 200 ml\nsaba banana | 3\npotato | 2\ncabbage | 1/2 head\nchickpeas | 1/2 cup\nonion | 1\nwater | 2 cups",
+    "instructions": "Brown pork with onion\nadd tomato sauce and water.\nSimmer until tender, add potatoes, saba and chickpeas.\nAdd cabbage and cook briefly before serving.",
+    "minutes": 75,
+    "servings": 4,
+    "image_path": "images/recipes/pork-pochero.webp"
+  },
+  {
+    "title": "Bola-Bola",
+    "category": "Pork",
+    "description": "Filipino ground pork meatballs.",
+    "ingredients": "ground pork | 500 g\negg | 1\ncarrot | 1 grated\ngarlic | 3 cloves\nbreadcrumbs | 1/3 cup\nsalt | 1 tsp\noil | 2 tbsp",
+    "instructions": "Combine pork, egg, carrot, garlic, breadcrumbs and salt.\nShape into balls and pan-fry in batches.\nCook centers to 71°C and serve with dipping sauce.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/bola-bola.webp"
+  },
+  {
+    "title": "Pork Embutido",
+    "category": "Pork",
+    "description": "Steamed Filipino meatloaf with colorful fillings.",
+    "ingredients": "ground pork | 600 g\ncarrot | 1\negg | 2\nbreadcrumbs | 1/2 cup\nraisins | 2 tbsp\nhard-boiled egg | 2\nbell pepper | 1",
+    "instructions": "Mix ground pork, raw eggs, vegetables, raisins and breadcrumbs.\nShape into rolls around boiled eggs and wrap in foil.\nSteam until center reaches 71°C\ncool briefly before slicing.",
+    "minutes": 75,
+    "servings": 6,
+    "image_path": "images/recipes/pork-embutido.webp"
+  },
+  {
+    "title": "Beef Morcon",
+    "category": "Beef",
+    "description": "Rolled beef braised in tomato sauce.",
+    "ingredients": "thin beef flank | 700 g\ncarrot | 1\npickle | 2\nhard-boiled egg | 2\nsausage | 2\ntomato sauce | 250 ml\nstock | 2 cups",
+    "instructions": "Lay beef flat, arrange carrot, pickle, egg and sausage, roll and tie.\nBrown roll then add tomato sauce and stock.\nBraise until tender and filling reaches 74°C\nslice after resting.",
+    "minutes": 120,
+    "servings": 6,
+    "image_path": "images/recipes/beef-morcon.webp"
+  },
+  {
+    "title": "Relyenong Manok",
+    "category": "Chicken",
+    "description": "Stuffed deboned chicken for celebrations.",
+    "ingredients": "deboned chicken | 1.2 kg\nground pork | 300 g\ncarrot | 1\negg | 1\nraisins | 2 tbsp\nbreadcrumbs | 1/3 cup\nsalt | 1 tsp",
+    "instructions": "Mix filling ingredients and stuff chicken without packing tightly.\nSecure opening and roast at 180°C.\nCook chicken and center of stuffing to 74°C\nrest before slicing.",
+    "minutes": 120,
+    "servings": 6,
+    "image_path": "images/recipes/relyenong-manok.webp"
+  },
+  {
+    "title": "Chicken Caldereta",
+    "category": "Chicken",
+    "description": "Chicken in rich tomato sauce with potatoes and peppers.",
+    "ingredients": "chicken | 700 g\ntomato sauce | 250 ml\nliver spread | 2 tbsp\npotato | 2\nbell pepper | 1\ncarrot | 1\nonion | 1\nwater | 1 cup",
+    "instructions": "Brown chicken with onion.\nAdd tomato sauce, liver spread and water\nsimmer.\nAdd vegetables and cook until tender and chicken reaches 74°C.",
+    "minutes": 60,
+    "servings": 4,
+    "image_path": "images/recipes/chicken-caldereta.webp"
+  },
+  {
+    "title": "Lengua Estofado",
+    "category": "Beef",
+    "description": "Tender beef tongue braised with savory sauce.",
+    "ingredients": "beef tongue | 1 kg\nonion | 1\ngarlic | 4 cloves\nbay leaf | 2\nsoy sauce | 3 tbsp\nvinegar | 2 tbsp\nsugar | 1 tbsp\nstock | 2 cups",
+    "instructions": "Simmer tongue until tender, then peel outer skin and slice.\nSauté onion and garlic\nadd tongue, stock, soy sauce and vinegar.\nSimmer until sauce reduces and season to taste.",
+    "minutes": 180,
+    "servings": 6,
+    "image_path": "images/recipes/lengua-estofado.webp"
+  },
+  {
+    "title": "Beef Salpicao",
+    "category": "Beef",
+    "description": "Garlicky seared beef cubes.",
+    "ingredients": "beef sirloin | 500 g\ngarlic | 8 cloves\nsoy sauce | 2 tbsp\nWorcestershire sauce | 1 tbsp\nbutter | 2 tbsp\noil | 1 tbsp",
+    "instructions": "Pat beef dry and season with sauces.\nSear in hot oil in batches to at least 63°C\nrest 3 minutes.\nSauté garlic in butter and toss with beef.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/beef-salpicao.webp"
+  },
+  {
+    "title": "Beef Picadillo",
+    "category": "Beef",
+    "description": "Ground beef and potatoes in tomato broth.",
+    "ingredients": "ground beef | 500 g\npotato | 2\ncarrot | 1\ntomato | 3\nonion | 1\ngarlic | 3 cloves\nwater | 1 cup",
+    "instructions": "Sauté onion and garlic\nbrown beef to 71°C.\nAdd tomatoes and water\nsimmer.\nAdd potato and carrot and cook until tender.",
+    "minutes": 40,
+    "servings": 4,
+    "image_path": "images/recipes/beef-picadillo.webp"
+  },
+  {
+    "title": "Adobong Pusit",
+    "category": "Seafood",
+    "description": "Squid adobo with its dark ink sauce.",
+    "ingredients": "cleaned squid | 500 g\nvinegar | 1/4 cup\nsoy sauce | 2 tbsp\ngarlic | 4 cloves\nonion | 1\nsquid ink | 1 tsp optional",
+    "instructions": "Sauté onion and garlic.\nAdd vinegar, soy sauce and ink\nsimmer sauce.\nAdd squid and cook briefly until opaque and firm\navoid overcooking.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/adobong-pusit.webp"
+  },
+  {
+    "title": "Pusit sa Gata",
+    "category": "Seafood",
+    "description": "Squid simmered in creamy coconut milk.",
+    "ingredients": "squid | 500 g\ncoconut milk | 400 ml\nonion | 1\ngarlic | 3 cloves\nginger | 20 g\nchili | 1",
+    "instructions": "Sauté aromatics, add coconut milk and chili.\nSimmer to slightly reduce sauce.\nAdd squid and cook briefly until opaque and firm.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/pusit-sa-gata.webp"
+  },
+  {
+    "title": "Cheesy Baked Tahong",
+    "category": "Seafood",
+    "description": "Baked mussels topped with cheese and garlic.",
+    "ingredients": "mussels | 700 g\nbutter | 3 tbsp\ngarlic | 4 cloves\ncheese | 100 g\nbreadcrumbs | 1/4 cup",
+    "instructions": "Discard cracked mussels and any that fail to close when tapped.\nSteam until shells open\ndiscard any unopened, remove top shells.\nTop with garlic butter, cheese and crumbs\nbake at 200°C until hot and golden.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/cheesy-baked-tahong.webp"
+  },
+  {
+    "title": "Ginisang Tahong",
+    "category": "Seafood",
+    "description": "Mussels cooked with ginger, garlic and tomatoes.",
+    "ingredients": "mussels | 800 g\ntomato | 2\nginger | 20 g\nonion | 1\ngarlic | 3 cloves\nwater | 1/2 cup",
+    "instructions": "Clean mussels and discard damaged ones or those that do not close when tapped.\nSauté aromatics and add water and mussels\ncover and steam until opened.\nDiscard unopened mussels and serve immediately.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/ginisang-tahong.webp"
+  },
+  {
+    "title": "Tahong sa Gata",
+    "category": "Seafood",
+    "description": "Mussels in a fragrant coconut broth.",
+    "ingredients": "mussels | 800 g\ncoconut milk | 400 ml\nginger | 20 g\ngarlic | 3 cloves\nonion | 1\nchili | 1",
+    "instructions": "Clean and sort mussels\ndiscard cracked or unresponsive open shells.\nSauté aromatics and simmer coconut milk.\nAdd mussels and cover until shells open\ndiscard unopened ones.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/tahong-sa-gata.webp"
+  },
+  {
+    "title": "Ensaladang Talong",
+    "category": "Vegetables",
+    "description": "Grilled eggplant salad with tomato and onion.",
+    "ingredients": "eggplant | 3\ntomato | 2\nred onion | 1\nvinegar | 2 tbsp\nsalt | 1/2 tsp",
+    "instructions": "Grill eggplants until soft and skin is charred.\nPeel and mash lightly.\nMix with chopped tomato, onion, vinegar and salt.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/ensaladang-talong.webp"
+  },
+  {
+    "title": "Ensaladang Mangga",
+    "category": "Vegetables",
+    "description": "Tangy green mango salad.",
+    "ingredients": "green mango | 2\ntomato | 2\nred onion | 1\ncooked shrimp paste | 1 tbsp\ncalamansi juice | 1 tbsp",
+    "instructions": "Peel and julienne mango.\nChop tomato and onion.\nToss with shrimp paste and calamansi\nserve chilled.",
+    "minutes": 15,
+    "servings": 4,
+    "image_path": "images/recipes/ensaladang-mangga.webp"
+  },
+  {
+    "title": "Atsarang Papaya",
+    "category": "Vegetables",
+    "description": "Refrigerated sweet-sour green papaya pickle.",
+    "ingredients": "green papaya | 500 g\ncarrot | 1\nginger | 20 g\nvinegar | 1 cup\nsugar | 1/2 cup\nsalt | 1 tbsp",
+    "instructions": "Shred papaya and carrot, salt papaya and squeeze out excess liquid.\nBoil vinegar, sugar and ginger then cool.\nPack vegetables in clean jar, cover with brine and refrigerate\nnot shelf-stable.",
+    "minutes": 35,
+    "servings": 6,
+    "image_path": "images/recipes/atsarang-papaya.webp"
+  },
+  {
+    "title": "Lumpiang Shanghai",
+    "category": "Pork",
+    "description": "Crisp Filipino pork spring rolls.",
+    "ingredients": "ground pork | 500 g\ncarrot | 1\nonion | 1\ngarlic | 3 cloves\negg | 1\nlumpia wrappers | 25\noil | for frying",
+    "instructions": "Combine pork, minced vegetables and egg.\nRoll small portions tightly in wrappers and seal edges.\nFry in batches until crisp and filling reaches 71°C.",
+    "minutes": 45,
+    "servings": 6,
+    "image_path": "images/recipes/lumpiang-shanghai.webp"
+  },
+  {
+    "title": "Lumpiang Gulay",
+    "category": "Vegetables",
+    "description": "Vegetable spring rolls with bean sprouts.",
+    "ingredients": "bean sprouts | 250 g\ncabbage | 2 cups\ncarrot | 1\ngarlic | 3 cloves\nlumpia wrappers | 15\noil | for frying",
+    "instructions": "Sauté garlic and vegetables until tender-crisp\ndrain and cool.\nWrap filling tightly in lumpia wrappers.\nFry until golden and serve with vinegar.",
+    "minutes": 35,
+    "servings": 4,
+    "image_path": "images/recipes/lumpiang-gulay.webp"
+  },
+  {
+    "title": "Banana Cue",
+    "category": "Desserts",
+    "description": "Caramel-coated fried saba bananas.",
+    "ingredients": "saba banana | 6\nbrown sugar | 1/2 cup\noil | for frying",
+    "instructions": "Peel bananas and heat oil carefully.\nFry bananas until nearly tender\nadd sugar and turn until coated.\nDrain briefly and serve on skewers after cooling slightly.",
+    "minutes": 20,
+    "servings": 4,
+    "image_path": "images/recipes/banana-cue.webp"
+  },
+  {
+    "title": "Camote Cue",
+    "category": "Desserts",
+    "description": "Sweet potato slices coated in caramel.",
+    "ingredients": "sweet potato | 500 g\nbrown sugar | 1/2 cup\noil | for frying",
+    "instructions": "Peel and cut sweet potatoes into thick slices.\nFry until tender, then sprinkle sugar into oil carefully.\nTurn until coated and caramelized\ndrain and cool slightly.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/camote-cue.webp"
+  },
+  {
+    "title": "Maruya",
+    "category": "Desserts",
+    "description": "Filipino banana fritters.",
+    "ingredients": "saba banana | 5 ripe\nflour | 1 cup\nbaking powder | 1 tsp\negg | 1\nmilk | 1/2 cup\nsugar | 2 tbsp\noil | for frying",
+    "instructions": "Mash or fan-slice bananas.\nMix flour, baking powder, egg, milk and sugar\ncoat bananas.\nFry until golden and cooked through\ndrain.",
+    "minutes": 25,
+    "servings": 4,
+    "image_path": "images/recipes/maruya.webp"
+  },
+  {
+    "title": "Ginataang Bilo-Bilo",
+    "category": "Desserts",
+    "description": "Coconut dessert soup with sticky rice balls and sweet roots.",
+    "ingredients": "glutinous rice flour | 1 cup\nwater | 1/2 cup\ncoconut milk | 800 ml\nsweet potato | 250 g\nsaba banana | 3\ncooked tapioca pearls | 1/2 cup\nsugar | 1/3 cup",
+    "instructions": "Mix flour with water and roll into small balls.\nSimmer coconut milk with sweet potato and sugar until nearly tender.\nAdd rice balls, banana and pearls\ncook until balls float and are cooked through.",
+    "minutes": 45,
+    "servings": 6,
+    "image_path": "images/recipes/ginataang-bilo-bilo.webp"
+  },
+  {
+    "title": "Halo-Halo",
+    "category": "Desserts",
+    "description": "Layered shaved ice with sweet Filipino toppings.",
+    "ingredients": "shaved ice | 4 cups\nsweetened beans | 1/2 cup\nnata de coco | 1/2 cup\nsweetened banana | 1/2 cup\nevaporated milk | 1 cup\nube halaya | 1/2 cup\nleche flan | 4 slices",
+    "instructions": "Layer chilled beans, nata and banana in glasses.\nAdd shaved ice and evaporated milk.\nTop with ube and flan\nmix just before eating.",
+    "minutes": 15,
+    "servings": 4,
+    "image_path": "images/recipes/halo-halo.webp"
+  },
+  {
+    "title": "Buko Pandan",
+    "category": "Desserts",
+    "description": "Chilled coconut and pandan jelly dessert.",
+    "ingredients": "young coconut strips | 2 cups\npandan jelly | 2 cups prepared\nall-purpose cream | 250 ml\ncondensed milk | 1/2 cup\ncooked tapioca pearls | 1/2 cup",
+    "instructions": "Prepare and chill pandan jelly according to package directions.\nDice jelly and mix with coconut and pearls.\nFold in cream and condensed milk\nrefrigerate until cold.",
+    "minutes": 30,
+    "servings": 6,
+    "image_path": "images/recipes/buko-pandan.webp"
+  },
+  {
+    "title": "Puto",
+    "category": "Desserts",
+    "description": "Soft steamed Filipino rice cakes.",
+    "ingredients": "rice flour | 1 cup\nsugar | 1/3 cup\nbaking powder | 2 tsp\ncoconut milk | 3/4 cup\negg | 1\ncheese | optional",
+    "instructions": "Mix dry ingredients and whisk in coconut milk and egg.\nPour into greased small molds and add cheese if desired.\nSteam 12–18 minutes until set and a tester comes out clean.",
+    "minutes": 35,
+    "servings": 6,
+    "image_path": "images/recipes/puto.webp"
+  },
+  {
+    "title": "Bibingka",
+    "category": "Desserts",
+    "description": "Baked rice cake with coconut and salted egg.",
+    "ingredients": "rice flour | 1 cup\ncoconut milk | 1 cup\nsugar | 1/2 cup\negg | 2\nbaking powder | 2 tsp\nsalted egg | 1\nbanana leaf | for lining",
+    "instructions": "Whisk flour, sugar, baking powder, eggs and coconut milk.\nLine baking pan with softened banana leaf, pour batter and add salted egg slices.\nBake at 180°C until set and a tester comes out clean.",
+    "minutes": 45,
+    "servings": 6,
+    "image_path": "images/recipes/bibingka.webp"
+  },
+  {
+    "title": "Pork Adobo",
+    "category": "Pork",
+    "description": "Pork belly simmered in a tangy, dark garlic sauce.",
+    "ingredients": "pork belly | 600 g\nsoy sauce | 1/4 cup\ncane vinegar | 1/3 cup\ngarlic | 6 cloves\nbay leaf | 2\nblack peppercorn | 1 tsp\nwater | 1 cup",
+    "instructions": "Cut the pork into bite-size cubes and brown in a pot.\nAdd the crushed garlic, soy sauce, water, bay leaves and peppercorns. Cover and simmer until nearly tender.\nPour in the vinegar, bring to a boil and simmer uncovered until the pork is tender and the sauce coats it.",
+    "minutes": 65,
+    "servings": 4,
+    "image_path": "images/recipes/pork-adobo.webp"
+  },
+  {
+    "title": "Igado",
+    "category": "Pork",
+    "description": "An Ilocano pork and liver dish with a pleasantly sour sauce.",
+    "ingredients": "pork tenderloin | 400 g\npork liver | 200 g\ngarlic | 4 cloves\nonion | 1\nsoy sauce | 3 tbsp\ncane vinegar | 3 tbsp\ngreen peas | 1/2 cup\nred bell pepper | 1\nbay leaf | 2\nwater | 1 cup\noil | 1 tbsp",
+    "instructions": "Slice the pork and liver into thin strips, keeping them separate.\nCook onion and garlic in oil, then brown the pork. Add soy sauce, vinegar, water and bay leaves; simmer until tender.\nAdd liver, peas and sliced pepper; cook until the liver reaches 71°C and the vegetables are tender. Adjust seasoning.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/igado.webp"
+  },
+  {
+    "title": "Pork Hamonado",
+    "category": "Pork",
+    "description": "Sweet pineapple and soy braised pork with a glossy sauce.",
+    "ingredients": "pork belly | 600 g\npineapple juice | 1 cup\npineapple chunks | 1 cup\nsoy sauce | 3 tbsp\ngarlic | 4 cloves\nbrown sugar | 1 tbsp\noil | 1 tbsp",
+    "instructions": "Brown pork cubes in oil and drain excess fat.\nAdd garlic, pineapple juice and soy sauce; simmer covered until the meat is fork-tender, adding water if necessary.\nStir in pineapple chunks and sugar to taste. Reduce the sauce uncovered and serve with rice.",
+    "minutes": 65,
+    "servings": 4,
+    "image_path": "images/recipes/pork-hamonado.webp"
+  },
+  {
+    "title": "Pork Estofado",
+    "category": "Pork",
+    "description": "A sweet-sour pork stew with saba bananas and carrots.",
+    "ingredients": "pork shoulder | 600 g\nsaba banana | 3\ncarrot | 1\nChinese sausage | 1\ngarlic | 4 cloves\nsoy sauce | 3 tbsp\ncane vinegar | 3 tbsp\nbrown sugar | 1 tbsp\nwater | 1 cup\noil | 2 tbsp",
+    "instructions": "Peel and slice the saba; pan-fry until golden, then set aside.\nBrown the pork with garlic. Add soy sauce, vinegar and water and simmer covered until tender.\nAdd the carrot, sliced sausage and sugar; continue cooking until everything is cooked through. Fold in the fried bananas and reduce the sauce.",
+    "minutes": 75,
+    "servings": 4,
+    "image_path": "images/recipes/pork-estofado.webp"
+  },
+  {
+    "title": "Chicken Binakol",
+    "category": "Chicken",
+    "description": "A Visayan chicken soup with young coconut and ginger.",
+    "ingredients": "chicken | 600 g\nyoung coconut water | 3 cups\nyoung coconut meat | 1 cup\nginger | 30 g\ngarlic | 3 cloves\nonion | 1\nlemongrass | 1 stalk\nchili leaves | 1 cup\nfish sauce | 1 tbsp\noil | 1 tbsp",
+    "instructions": "Sauté sliced ginger, onion and garlic, then add chicken and cook briefly.\nPour in coconut water and add bruised lemongrass. Simmer until the chicken reaches 74°C and is tender.\nAdd coconut strips and chili leaves in the last few minutes. Season with fish sauce and remove the lemongrass before serving.",
+    "minutes": 50,
+    "servings": 4,
+    "image_path": "images/recipes/chicken-binakol.webp"
+  },
+  {
+    "title": "Pininyahang Manok",
+    "category": "Chicken",
+    "description": "A creamy pineapple chicken stew with colorful vegetables.",
+    "ingredients": "chicken | 600 g\npineapple chunks | 1 cup\npineapple juice | 1/2 cup\nevaporated milk | 1 cup\ncarrot | 1\nred bell pepper | 1\ngarlic | 4 cloves\nonion | 1\nfish sauce | 1 tbsp\noil | 1 tbsp",
+    "instructions": "Cook chopped onion and garlic in oil; brown chicken on all sides.\nAdd pineapple juice, chunks and sliced carrot. Simmer with a lid until chicken reaches 74°C.\nTurn heat down and stir in milk and pepper strips. Simmer gently until the vegetables soften; season with fish sauce.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/pininyahang-manok.webp"
+  },
+  {
+    "title": "Beef Pares",
+    "category": "Beef",
+    "description": "Tender beef with star anise and a slightly sweet soy gravy.",
+    "ingredients": "beef brisket | 600 g\nbeef stock | 3 cups\nsoy sauce | 1/4 cup\nstar anise | 2\nbrown sugar | 2 tbsp\nginger | 25 g\ngarlic | 4 cloves\nonion | 1\nspring onion | 2 stalks\ncornstarch | 1 tbsp\noil | 1 tbsp",
+    "instructions": "Sear beef chunks with chopped onion, ginger and garlic.\nAdd stock, soy sauce and star anise. Cover and gently simmer for 90 minutes or longer until fork-tender.\nSweeten to taste and stir in cornstarch dissolved in a little cold water. Let the sauce thicken, remove star anise and garnish with spring onion.",
+    "minutes": 120,
+    "servings": 4,
+    "image_path": "images/recipes/beef-pares.webp"
+  },
+  {
+    "title": "Pata Tim",
+    "category": "Pork",
+    "description": "Slow-braised pork hock with soy, spices and leafy vegetables.",
+    "ingredients": "pork hock | 1.2 kg\nsoy sauce | 1/3 cup\nbrown sugar | 2 tbsp\nstar anise | 2\ngarlic | 5 cloves\nginger | 30 g\nwater | 4 cups\nshiitake mushroom | 100 g\npechay | 1 bunch\ncornstarch | 1 tbsp",
+    "instructions": "Place the hock in boiling water for 10 minutes, then discard that water.\nAdd fresh water, soy sauce, sugar, garlic, ginger and star anise. Simmer covered until the hock is very tender, topping up water as needed.\nAdd mushrooms and cook through. Blanch pechay separately; thicken the braising liquid with cornstarch slurry and serve over the hock.",
+    "minutes": 180,
+    "servings": 6,
+    "image_path": "images/recipes/pata-tim.webp"
+  },
+  {
+    "title": "Ginataang Langka at Danggit",
+    "category": "Vegetables",
+    "description": "Young jackfruit cooked in coconut milk with dried fish.",
+    "ingredients": "young jackfruit | 500 g\ncoconut milk | 2 cups\ndried danggit | 50 g\ngarlic | 4 cloves\nonion | 1\nginger | 20 g\ngreen chili | 2\nfish sauce | to taste\noil | 1 tbsp",
+    "instructions": "Use peeled, prepared young jackfruit and cut into small pieces.\nFry dried fish until cooked and set aside. Soften onion, garlic and ginger in the same pan.\nAdd jackfruit, coconut milk and chilies; simmer gently until the jackfruit is tender. Stir in dried fish and season to taste.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/ginataang-langka-at-danggit.webp"
+  },
+  {
+    "title": "Lumpiang Hubad",
+    "category": "Vegetables",
+    "description": "Fresh lumpia filling without wrappers, topped with peanut sauce.",
+    "ingredients": "firm tofu | 200 g\nsweet potato | 1\ncarrot | 1\ncabbage | 200 g\ngreen beans | 100 g\njicama | 1\ngarlic | 5 cloves\nonion | 1\nroasted peanuts | 1/4 cup\nsoy sauce | 2 tbsp\nbrown sugar | 1 tbsp\ncornstarch | 1 tbsp\nwater | 1 cup\noil | 2 tbsp",
+    "instructions": "Pan-fry tofu cubes until golden. Sauté onion and half the garlic, then add diced sweet potato and carrot with a splash of water.\nWhen nearly tender, add jicama, beans, cabbage and tofu; cook until the vegetables are tender but still crisp.\nFor the sauce, simmer water, remaining garlic, soy sauce and sugar; thicken with cornstarch slurry. Spoon over the vegetables and sprinkle with crushed peanuts.",
+    "minutes": 40,
+    "servings": 4,
+    "image_path": "images/recipes/lumpiang-hubad.webp"
+  },
+  {
+    "title": "Dinengdeng",
+    "category": "Vegetables",
+    "description": "An Ilocano vegetable broth flavored with fermented fish and grilled fish.",
+    "ingredients": "grilled tilapia | 1\nokra | 100 g\neggplant | 1\nstring beans | 100 g\nsquash | 200 g\ntomato | 2\nbagoong isda | 1 tbsp\nwater | 4 cups\nmalunggay leaves | 1 cup",
+    "instructions": "Bring water, chopped tomatoes and strained bagoong to a boil.\nAdd squash, eggplant, beans and okra in order of cooking time; simmer until tender.\nAdd malunggay and fully cooked grilled fish, heat briefly and serve hot. Check for fish bones.",
+    "minutes": 30,
+    "servings": 4,
+    "image_path": "images/recipes/dinengdeng.webp"
+  },
+  {
+    "title": "Inampalayahang Manok",
+    "category": "Chicken",
+    "description": "A savory chicken and bitter melon soup with fresh ginger.",
+    "ingredients": "chicken | 600 g\nbitter melon | 1\ntomato | 2\nonion | 1\nginger | 25 g\ngarlic | 3 cloves\nfish sauce | 1 tbsp\nwater | 5 cups\noil | 1 tbsp",
+    "instructions": "Remove the bitter melon seeds and slice thinly.\nSauté onion, garlic, ginger and tomatoes. Add chicken and fish sauce; stir until the outside of the meat changes color.\nAdd water and simmer until chicken reaches 74°C and is tender. Add bitter melon and cook until just tender.",
+    "minutes": 45,
+    "servings": 4,
+    "image_path": "images/recipes/inampalayahang-manok.webp"
+  },
+  {
+    "title": "Ube Halaya",
+    "category": "Desserts",
+    "description": "A thick purple yam spread with a rich coconut flavor.",
+    "ingredients": "purple yam | 500 g\ncoconut milk | 1 cup\nevaporated milk | 1/2 cup\nsugar | 1/2 cup\nbutter | 2 tbsp",
+    "instructions": "Peel and steam the yam until completely soft, then mash it.\nCombine mashed yam, coconut milk, evaporated milk and sugar in a heavy pan. Cook over medium-low heat, stirring frequently.\nWhen the mixture is thick enough to hold its shape, stir in butter. Transfer to a greased dish, cool and refrigerate.",
+    "minutes": 65,
+    "servings": 8,
+    "image_path": "images/recipes/ube-halaya.webp"
+  },
+  {
+    "title": "Sapin-Sapin",
+    "category": "Desserts",
+    "description": "Colorful steamed layers of sticky rice cake.",
+    "ingredients": "glutinous rice flour | 2 cups\ncoconut milk | 2 cups\nsugar | 3/4 cup\nube halaya | 2 tbsp\nripe jackfruit | 2 tbsp\npandan extract | 1/4 tsp\nlatik | 1/4 cup\ncoconut oil | 1 tsp",
+    "instructions": "Whisk rice flour, coconut milk and sugar until smooth. Divide into three equal portions.\nMix ube into one portion, finely chopped jackfruit into another and pandan into the remaining portion. Use a greased shallow heatproof mold.\nSteam the first layer until firm, then add and steam the second and third layers separately. Continue until fully set with no raw batter. Cool, unmold and top with latik.",
+    "minutes": 60,
+    "servings": 8,
+    "image_path": "images/recipes/sapin-sapin.webp"
+  },
+  {
+    "title": "Cassava Cake",
+    "category": "Desserts",
+    "description": "A baked cassava and coconut dessert with a golden milk topping.",
+    "ingredients": "commercial frozen grated cassava | 500 g\ncoconut milk | 1 cup\ncondensed milk | 1/2 cup\nevaporated milk | 1/2 cup\negg | 1\nsugar | 2 tbsp\nbutter | 1 tbsp",
+    "instructions": "Thaw commercially prepared grated sweet cassava and drain excess liquid; never use raw bitter cassava or taste uncooked batter.\nMix cassava, coconut milk, most of the condensed milk, evaporated milk, egg and sugar. Pour into a greased baking dish.\nBake at 175°C until completely cooked through and firm, about 50 to 60 minutes. Spread remaining condensed milk on top and bake until golden. Cool before slicing.",
+    "minutes": 75,
+    "servings": 8,
+    "image_path": "images/recipes/cassava-cake.webp"
+  },
+  {
+    "title": "Puto Bumbong",
+    "category": "Desserts",
+    "description": "A home-style purple steamed rice cake served with coconut and muscovado.",
+    "ingredients": "glutinous rice flour | 2 cups\nwater | 3/4 cup\nube flavoring | 1/2 tsp\nbutter | 2 tbsp\ngrated coconut | 1 cup\nmuscovado sugar | 1/4 cup\nbanana leaf | 4 pieces",
+    "instructions": "Combine glutinous rice flour with ube flavoring and gradually add water until the mixture resembles moist coarse crumbs.\nShape small portions into narrow logs on banana leaf strips. Steam in a covered steamer for about 15 to 20 minutes or until cooked through and sticky.\nBrush with butter, top with grated coconut and muscovado, and serve warm.",
+    "minutes": 35,
+    "servings": 6,
+    "image_path": "images/recipes/puto-bumbong.webp"
+  }
+]

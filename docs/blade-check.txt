@@ -1,0 +1,12 @@
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/f74d8b96ffab56d409da7ef9e1e21841.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/47fc84ccaf842fbc0993a575f99eaf4c.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/cb66f1ddd6d3043370b103357db54a5c.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/c4eeefe38e3a99bfc25268b7c5458679.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/9991d99320966b37e648882e20e9acbf.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/a28d9a7ee30ac40c769b4c3961ca0144.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/b2c9b739b533bc6e2f3ba32a1b4c29c7.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/671139ccd8194a003aa699b5d0f7a131.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/fdd2eed2dd4cc554aa9953eed0b2a0d6.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/5a7160871f95ca10e160252ba82b273a.php
+No syntax errors detected in /mnt/data/finalbuild/lutong-pinoy/storage/framework/views/5d1dd1b105d2861f2b91291d50c659c3.php
+Compiled all Blade views.

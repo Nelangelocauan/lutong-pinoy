@@ -1,0 +1,2 @@
+@props(['pages'])
+@if($pages->hasPages())<nav class="page-links" aria-label="Pagination">@if($pages->onFirstPage())<span class="disabled">← Previous</span>@else<a href="{{ $pages->previousPageUrl() }}">← Previous</a>@endif<span>Page {{ $pages->currentPage() }} of {{ $pages->lastPage() }}</span>@if($pages->hasMorePages())<a href="{{ $pages->nextPageUrl() }}">Next →</a>@else<span class="disabled">Next →</span>@endif</nav>@endif

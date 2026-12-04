@@ -1,0 +1,65 @@
+
+  GET|HEAD        / ............................. home › RecipeController@home
+                  ⇂ web
+  GET|HEAD        about ................................................ about
+                  ⇂ web
+  GET|HEAD        admin .................. admin.index › AdminController@index
+                  ⇂ web
+                  ⇂ auth
+                  ⇂ App\Http\Middleware\Admin
+  GET|HEAD        authors/{user} ...... authors.show › RecipeController@author
+                  ⇂ web
+  GET|HEAD        favorites ....... favorites.index › FavoriteController@index
+                  ⇂ web
+                  ⇂ auth
+  GET|HEAD        login ................................................ login
+                  ⇂ web
+                  ⇂ guest
+  POST            login ... login.store › AuthenticatedSessionController@store
+                  ⇂ web
+                  ⇂ guest
+                  ⇂ throttle:6,1
+  POST            logout ..... logout › AuthenticatedSessionController@destroy
+                  ⇂ web
+                  ⇂ auth
+  GET|HEAD        my-recipes ............ recipes.mine › RecipeController@mine
+                  ⇂ web
+                  ⇂ auth
+  GET|HEAD        recipes ............. recipes.index › RecipeController@index
+                  ⇂ web
+  POST            recipes ............. recipes.store › RecipeController@store
+                  ⇂ web
+                  ⇂ auth
+  GET|HEAD        recipes/create .... recipes.create › RecipeController@create
+                  ⇂ web
+                  ⇂ auth
+  PUT|PATCH       recipes/{recipe} .. recipes.update › RecipeController@update
+                  ⇂ web
+                  ⇂ auth
+  DELETE          recipes/{recipe} recipes.destroy › RecipeController@destroy
+                  ⇂ web
+                  ⇂ auth
+  GET|HEAD        recipes/{recipe} ...... recipes.show › RecipeController@show
+                  ⇂ web
+  GET|HEAD        recipes/{recipe}/edit . recipes.edit › RecipeController@edit
+                  ⇂ web
+                  ⇂ auth
+  POST            recipes/{recipe}/favorite favorites.store › FavoriteController@store
+                  ⇂ web
+                  ⇂ auth
+  DELETE          recipes/{recipe}/favorite favorites.destroy › FavoriteController@destroy
+                  ⇂ web
+                  ⇂ auth
+  GET|HEAD        register ........ register › RegisteredUserController@create
+                  ⇂ web
+                  ⇂ guest
+  POST            register ... register.store › RegisteredUserController@store
+                  ⇂ web
+                  ⇂ guest
+                  ⇂ throttle:6,1
+  GET|HEAD        storage/{path} storage.local › vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemServiceProvider.php:111
+  PUT             storage/{path} storage.local.upload › vendor/laravel/framework/src/Illuminate/Filesystem/FilesystemServiceProvider.php:119
+  GET|HEAD        up vendor/laravel/framework/src/Illuminate/Foundation/Configuration/ApplicationBuilder.php:224
+
+                                                           Showing [23] routes
+
