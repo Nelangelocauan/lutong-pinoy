@@ -1,42 +1,336 @@
-# Lutong Pinoy — Filipino Recipe Collection (V7)
+# \# Lutong Pinoy – Filipino Recipe Collection
 
-Laravel 13.32.0 / PHP 8.4.1+ / SQLite / Blade / Tailwind CSS 4 with custom dark culinary styling. Derived from the provided Game Review Board Laravel project; no game-review data, credentials, or .env files are bundled. This is a recipe platform, not a restaurant checkout or reservations system.
+# 
 
-## Clean installation (Windows PowerShell)
+# \## Project Overview
 
-Install PHP 8.4.1 or newer and Composer. Enable pdo_sqlite, sqlite3, mbstring, dom, xml, xmlwriter, fileinfo, openssl and the normal Laravel PHP extensions. Open the extracted `lutong-pinoy` folder in VS Code and run:
+# 
 
-```powershell
-composer install
-Copy-Item .env.example .env
-php artisan key:generate
-if (!(Test-Path database/database.sqlite)) { New-Item database/database.sqlite -ItemType File }
-php artisan migrate --seed
-php artisan serve
-```
+# Lutong Pinoy is a web-based Filipino recipe collection system developed as our final academic project at the University of Baguio.
 
-Open http://127.0.0.1:8000. You can also run `setup.bat` once and then `php artisan serve`. The CSS is included precompiled; no npm install is needed. To rebuild Tailwind from source, use `npm install` then `npm run build` (or regenerate public/css/tailwind.css using Tailwind CLI). Local demo only; change demo credentials and APP_DEBUG before publishing. The included .env.example defaults to SQLite; never expose .env or the database via the web server.
+# 
 
-## Upgrade an older Lutong Pinoy
+# Our system provides users with a convenient platform to discover Filipino dishes, explore ingredients, view cooking instructions, manage recipes, and save their favorite dishes. It aims to promote Filipino cuisine through an accessible and user-friendly digital platform.
 
-Back up the entire existing folder, especially `.env`, `database/database.sqlite`, and `public/images/uploads`. Copy this ZIP's project files over the existing project (do not overwrite the existing database or .env). Run `composer install`, `php artisan migrate`, `php artisan db:seed`, `php artisan optimize:clear`. The added migration normalizes existing recipe category/ingredient snapshots and preserves owner IDs. The seeder adopts old unowned seeded dishes into the demo admin account and skips matching admin recipes already seeded. Never run migrate:fresh on a database you wish to retain. For a clean academic demo, install into a NEW folder instead.
+# 
 
-## Demo accounts (not production credentials)
+# \## System Features
 
-- Admin: admin@lutongpinoy.test / DemoAdmin2026!
-- Normal user: cook@lutongpinoy.test / DemoCook2026!
+# 
 
-## Relationships
+# \- User registration, login, and logout
 
-User hasMany Recipe; Recipe belongsTo User. Recipe belongsToMany Category (`category_recipe`); Recipe belongsToMany Ingredient (`ingredient_recipe`, including amount and position); User belongsToMany Recipe (`favorites`). Pivot composite primary keys prevent duplicates. Owner/admin restrictions are checked server-side. `recipes.category` and `recipes.ingredients` remain compatibility snapshots, synchronized on save; filters/detail views read relational tables.
+# \- Administrator and regular user accounts
 
-## Verification and academic documentation
+# \- Filipino recipe collection
 
-See `docs/erd.png`, `docs/technical-document.md`, `docs/routes.json`, `docs/test-log.csv`, and `docs/screenshots`. Run `php artisan test` after install (SQLite in-memory, no production DB). Actual PHP lint, Blade compile, registered routes and asset checks succeeded in the build environment. The full DB-backed Laravel tests were blocked by missing PHP extensions; do not report them as passed. Screenshots of actual guest HTML responses for login, register and about are included; take the other required live screenshots after installation. The 116-recipe catalog has 116 local AI-generated photorealistic image assets; 65 are low-resolution crops from a 100-dish contact sheet. The former 12 SVG dish illustrations now have WebP replacements. Older SVG files remain as compatibility fallbacks. All images are illustrative, not evidence of cooked dishes. See docs/IMAGE-CREDITS.md.
+# \- Recipe creation, viewing, updating, and deletion
 
-## V6 upgrade
-Live AJAX dish-name, category and ingredient filtering and pagination use the existing GET /recipes endpoint. No new migration is needed if V5 migrations are applied. After backup and copying the update, run `php artisan migrate`, `php artisan db:seed`, `php artisan optimize:clear`. Existing admin-owned dishes are skipped by the existing idempotent seeder, and new dishes are inserted with pivot links. Existing user-uploaded images and favorites are preserved. A fresh seed produces 116 catalog recipes; existing custom recipes can increase the total. V5 Word draft and guest screenshots are historical; refresh them before submission.
+# \- Real-time recipe search using AJAX
+
+# \- Category and ingredient filtering
+
+# \- Recipe image uploading
+
+# \- Favorite recipe management
+
+# \- Role-based access control
+
+# \- Responsive dark-themed user interface
+
+# \- Database relationships and pivot tables
+
+# 
+
+# \## Technologies Used
+
+# 
+
+# | Technology | Purpose |
+
+# |---|---|
+
+# | Laravel 13 | Backend framework |
+
+# | PHP 8.4.1+ | Server-side programming |
+
+# | SQLite | Database management |
+
+# | Blade | Template engine |
+
+# | Tailwind CSS 4 | User interface styling |
+
+# | JavaScript | Client-side functionality |
+
+# | AJAX | Real-time search and filtering |
+
+# | Composer | PHP dependency management |
+
+# | Git and GitHub | Version control |
+
+# 
+
+# \## Installation Guide
+
+# 
+
+# \### System Requirements
+
+# 
+
+# \- PHP 8.4.1 or higher
+
+# \- Composer
+
+# \- SQLite PHP extensions
+
+# \- Git
+
+# \- Visual Studio Code (recommended)
+
+# 
+
+# \### Step 1: Clone the repository
+
+# 
+
+# ```bash
+
+# git clone https://github.com/Nelangelocauan/lutong-pinoy.git
+
+# cd lutong-pinoy
+
+# ```
+
+# 
+
+# \### Step 2: Install dependencies
+
+# 
+
+# ```bash
+
+# composer install
+
+# ```
+
+# 
+
+# \### Step 3: Configure the environment
+
+# 
+
+# For Windows PowerShell:
+
+# 
+
+# ```powershell
+
+# Copy-Item .env.example .env
+
+# php artisan key:generate
+
+# ```
+
+# 
+
+# \### Step 4: Prepare the database
+
+# 
+
+# ```powershell
+
+# if (!(Test-Path database/database.sqlite)) {
+
+# &#x20;   New-Item database/database.sqlite -ItemType File
+
+# }
+
+# php artisan migrate --seed
+
+# ```
+
+# 
+
+# \### Step 5: Run the application
+
+# 
+
+# ```bash
+
+# php artisan serve
+
+# ```
+
+# 
+
+# Open the following address in your browser:
+
+# 
+
+# http://127.0.0.1:8000
+
+# 
+
+# The project includes precompiled CSS, so installing Node.js dependencies is not required for the standard local installation.
+
+# 
+
+# \## Demo Accounts
+
+# 
+
+# | Role | Email | Password |
+
+# |---|---|---|
+
+# | Administrator | admin@lutongpinoy.test | DemoAdmin2026! |
+
+# | Regular User | cook@lutongpinoy.test | DemoCook2026! |
+
+# 
+
+# These accounts are provided for local academic demonstration purposes only.
+
+# 
+
+# \## Database Relationships
+
+# 
+
+# The system implements Laravel Eloquent relationships to organize and manage recipe information.
+
+# 
+
+# | Relationship | Type |
+
+# |---|---|
+
+# | User to Recipes | One-to-Many |
+
+# | Recipe to User | Many-to-One |
+
+# | Recipes to Categories | Many-to-Many |
+
+# | Recipes to Ingredients | Many-to-Many |
+
+# | Users to Favorite Recipes | Many-to-Many |
+
+# 
+
+# \### Pivot Tables
+
+# 
+
+# \- `category\_recipe`
+
+# \- `ingredient\_recipe`
+
+# \- `favorites`
+
+# 
+
+# The ingredient pivot table also stores ingredient amounts and positions.
+
+# 
+
+# \## Entity Relationship Diagram
+
+# 
+
+# !\[Entity Relationship Diagram](docs/erd.png)
+
+# 
+
+# \## System Screenshots
+
+# 
+
+# \### Login Page
+
+# 
+
+# !\[Login Page](docs/screenshots/login.png)
+
+# 
+
+# \### Registration Page
+
+# 
+
+# !\[Registration Page](docs/screenshots/register.png)
+
+# 
+
+# \### About Page
+
+# 
+
+# !\[About Page](docs/screenshots/about.png)
+
+# 
+
+# \## System Testing
+
+# 
+
+# To execute the automated Laravel tests, run:
+
+# 
+
+# ```bash
+
+# php artisan test
+
+# ```
+
+# 
+
+# The project includes functional tests and supporting test documentation.
+
+# 
+
+# \## Project Documentation
+
+# 
+
+# \- \[Entity Relationship Diagram](docs/erd.png)
+
+# \- \[Technical Documentation](docs/technical-document.md)
+
+# \- \[System Test Log](docs/test-log.csv)
+
+# \- \[Registered Routes](docs/routes.json)
+
+# \- \[System Screenshots](docs/screenshots)
+
+# \- \[Recipe Sources](docs/RECIPE-SOURCES.md)
+
+# \- \[Image Credits](docs/IMAGE-CREDITS.md)
+
+# 
+
+# \## Acknowledgments
+
+# 
+
+# Our group developed this project using Laravel and other open-source technologies. We acknowledge the original starter project, recipe reference websites, and learning resources that contributed to the development of our system.
+
+# 
+
+# Recipe images are AI-generated illustrations intended for educational and demonstration purposes.
+
+# 
+
+# \## Academic Purpose
+
+# 
+
+# This project was developed as a final academic requirement under the School of Information Technology at the University of Baguio.
+
+# 
+
+# Lutong Pinoy aims to demonstrate our understanding of web development, database management, authentication, CRUD operations, and Laravel Eloquent relationships.
 
 
-## V7 update
-Adds 16 independently written recipe variants inspired by four cooking websites. See `docs/RECIPE-SOURCES.md` and `docs/V7-UPDATE.md`. Source references are shown on the seeded recipe detail pages. No schema change.
+
